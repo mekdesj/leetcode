@@ -25,8 +25,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/mekdesj/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0045-jump-game-ii](https://github.com/mekdesj/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/mekdesj/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0045-jump-game-ii](https://github.com/mekdesj/leetcode/tree/main/0045-jump-game-ii/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0045-jump-game-ii](https://github.com/mekdesj/leetcode/tree/main/0045-jump-game-ii/) | Medium |
 <!---LeetCode Topics End-->
